@@ -37,7 +37,7 @@ Your bullets, mapped to the code that backs each claim, plus talking points.
 
 ## Suggested next steps to make it yours
 
-1. Create the GitHub repo `om20an00/cloudpilot`, push, commit the generated `go.sum`, confirm CI is green.
+1. Create the GitHub repo `cloudpilot`, push, commit the generated `go.sum`, confirm CI is green.
 2. Create a free Linode account and run `cloudpilot configure` + one real instance lifecycle (delete it after!).
 3. Open 3-4 issues from `docs/ROADMAP.md` and implement one (e.g. the `cloudpilot_volume` resource); this is your "meaningful issues / contributions" story.
 4. Tag `v0.1.0` to produce release binaries via GoReleaser.

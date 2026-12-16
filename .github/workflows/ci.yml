@@ -15,7 +15,17 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest]
+        include:
+          # Linux: full run with the race detector (needs cgo).
+          - os: ubuntu-latest
+            race: "-race"
+            cgo: "1"
+          # macOS: the cgo/external-linker path produces test binaries that fail
+          # with "dyld: missing LC_UUID load command" on current runners, so use
+          # the pure-Go build (no race detector, which requires cgo).
+          - os: macos-latest
+            race: ""
+            cgo: "0"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-go@v5
@@ -25,9 +35,13 @@ jobs:
         run: go mod tidy
       - name: Vet
         run: go vet ./...
-      - name: Test (race detector + coverage)
-        run: go test -race -count=1 -coverprofile=coverage.txt ./...
+      - name: Test
+        env:
+          CGO_ENABLED: ${{ matrix.cgo }}
+        run: go test ${{ matrix.race }} -count=1 -coverprofile=coverage.txt ./...
       - name: Build all binaries
+        env:
+          CGO_ENABLED: ${{ matrix.cgo }}
         run: make build
       - uses: actions/upload-artifact@v4
         if: matrix.os == 'ubuntu-latest'
@@ -61,4 +75,6 @@ jobs:
           terraform_wrapper: false
       - run: go mod tidy
       - run: make build
-      - run: ./scripts/terraform-demo.sh
+      # Run through bash so it works even if the executable bit was lost
+      # (e.g. files committed from Windows).
+      - run: bash ./scripts/terraform-demo.sh

@@ -32,10 +32,10 @@ mock: build ## Run the local mock Linode API on :8080
 	./bin/mockserver
 
 demo: build ## 60-second demo of the CLI against the local mock API (no account needed)
-	./scripts/demo.sh
+	bash ./scripts/demo.sh
 
 tf-demo: build ## Demo the Terraform provider (needs terraform or tofu installed)
-	./scripts/terraform-demo.sh
+	bash ./scripts/terraform-demo.sh
 
 clean: ## Remove build output
 	rm -rf bin dist

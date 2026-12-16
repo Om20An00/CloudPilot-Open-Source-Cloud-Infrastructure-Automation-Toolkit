@@ -2,9 +2,9 @@
 
 # ☁️ CloudPilot
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:0E7C86,100:6FE3D0&height=220&section=header&text=CloudPilot&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Go%20%7C%20SDK%20%7C%20CLI%20%7C%20Terraform%20Provider%20%7C%20Akamai%20Cloud%20(Linode)&descAlignY=55&descSize=18" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:0E7C86,100:6FE3D0&height=220&section=header&text=CloudPilot&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Go%20%7C%20SDK%20%7C%20CLI%20%7C%20Terraform%20Provider%20%7C%20Cloud%20Infrastructure%20Automation&descAlignY=55&descSize=18" />
 
-<a href="https://github.com/om20an00/cloudpilot">
+<a href="https://github.com/Om20An00/CloudPilot-Open-Source-Cloud-Infrastructure-Automation-Toolkit">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0E7C86&center=true&vCenter=true&width=700&lines=Cloud+Infrastructure+Automation+Toolkit+in+Go;One+Shared+API+Client%2C+Three+Interfaces;Go+SDK+%2B+Cobra+CLI+%2B+Terraform+Provider;Retries%2C+Pagination%2C+Rate+Limits%2C+Structured+Errors" alt="Typing SVG" />
 </a>
 
@@ -13,25 +13,36 @@
 ![Go](https://img.shields.io/badge/Go-1.22+-0B1F3A?style=for-the-badge&logo=go&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-Plugin_Framework-123A5E?style=for-the-badge&logo=terraform&logoColor=white)
 ![Cobra](https://img.shields.io/badge/Cobra-CLI-0E7C86?style=for-the-badge&logo=go&logoColor=white)
-![REST](https://img.shields.io/badge/REST-Linode_API_v4-1A9E9E?style=for-the-badge&logo=akamai&logoColor=white)
+![REST](https://img.shields.io/badge/REST-Linode_API_v4-1A9E9E?style=for-the-badge&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI%2FCD-3FB8AF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Optional-0E7C86?style=for-the-badge&logo=docker&logoColor=white)
 
-![CI](https://img.shields.io/github/actions/workflow/status/om20an00/cloudpilot/ci.yml?style=flat-square&label=CI&color=0E7C86)
-![GitHub repo size](https://img.shields.io/github/repo-size/om20an00/cloudpilot?style=flat-square&color=0E7C86)
-![GitHub last commit](https://img.shields.io/github/last-commit/om20an00/cloudpilot?style=flat-square&color=0E7C86)
-![GitHub stars](https://img.shields.io/github/stars/om20an00/cloudpilot?style=flat-square&color=3FB8AF)
+[![CI](https://img.shields.io/github/actions/workflow/status/Om20An00/CloudPilot-Open-Source-Cloud-Infrastructure-Automation-Toolkit/ci.yml?style=flat-square&label=CI&color=0E7C86)](https://github.com/Om20An00/CloudPilot-Open-Source-Cloud-Infrastructure-Automation-Toolkit/actions)
+![GitHub repo size](https://img.shields.io/github/repo-size/Om20An00/CloudPilot-Open-Source-Cloud-Infrastructure-Automation-Toolkit?style=flat-square&color=0E7C86)
+![GitHub last commit](https://img.shields.io/github/last-commit/Om20An00/CloudPilot-Open-Source-Cloud-Infrastructure-Automation-Toolkit?style=flat-square&color=0E7C86)
+[![GitHub stars](https://img.shields.io/github/stars/Om20An00/CloudPilot-Open-Source-Cloud-Infrastructure-Automation-Toolkit?style=flat-square&color=3FB8AF)](https://github.com/Om20An00/CloudPilot-Open-Source-Cloud-Infrastructure-Automation-Toolkit/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/Om20An00/CloudPilot-Open-Source-Cloud-Infrastructure-Automation-Toolkit?style=flat-square&color=3FB8AF)](https://github.com/Om20An00/CloudPilot-Open-Source-Cloud-Infrastructure-Automation-Toolkit/fork)
+[![Issues](https://img.shields.io/github/issues/Om20An00/CloudPilot-Open-Source-Cloud-Infrastructure-Automation-Toolkit?style=flat-square&color=1A9E9E)](https://github.com/Om20An00/CloudPilot-Open-Source-Cloud-Infrastructure-Automation-Toolkit/issues)
+![PRs Welcome](https://img.shields.io/badge/PRs-welcome-0E7C86?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-0B1F3A?style=flat-square)
 
 ### ⚡ **No cloud account needed.** A bundled mock Linode API lets you try everything locally in 3 commands ⬇️
+
+[**⭐ Star**](https://github.com/Om20An00/CloudPilot-Open-Source-Cloud-Infrastructure-Automation-Toolkit) &nbsp;·&nbsp; [**🍴 Fork**](https://github.com/Om20An00/CloudPilot-Open-Source-Cloud-Infrastructure-Automation-Toolkit/fork) &nbsp;·&nbsp; [**🐛 Report a Bug**](https://github.com/Om20An00/CloudPilot-Open-Source-Cloud-Infrastructure-Automation-Toolkit/issues/new/choose) &nbsp;·&nbsp; [**💡 Request a Feature**](https://github.com/Om20An00/CloudPilot-Open-Source-Cloud-Infrastructure-Automation-Toolkit/issues/new/choose)
 
 </div>
 
 ---
 
+## 📑 Table of Contents
+
+[About](#-about-this-project) · [Architecture](#-architecture) · [Demo](#-demo) · [Features](#-features) · [Getting Started](#-getting-started) · [CLI](#-cli) · [Go SDK](#-go-sdk) · [Terraform Provider](#-terraform-provider) · [Testing](#-testing) · [Code Map](#-feature--code-map) · [Design Decisions](#-design-decisions--trade-offs) · [Fork & Contribute](#-fork-clone--contribute) · [Troubleshooting](#-troubleshooting) · [Roadmap](#-roadmap) · [Author](#-author)
+
+---
+
 ## 📖 About This Project
 
-**CloudPilot** is an open-source developer toolkit for provisioning, configuring and managing cloud infrastructure on **Akamai Cloud (Linode)**. It is built around one idea: write the hard parts (authentication, retries, pagination, error handling) **once**, then expose them three ways:
+**CloudPilot** is an open-source developer toolkit for provisioning, configuring and managing cloud infrastructure on **Linode**. It is built around one idea: write the hard parts (authentication, retries, pagination, error handling) **once**, then expose them three ways:
 
 - 🧰 a reusable **Go SDK** for your own applications,
 - ⌨️ a **CLI** for humans and shell scripts,
@@ -76,7 +87,7 @@ flowchart TB
 
   subgraph TARGETS["Backends"]
     direction LR
-    API["Akamai Cloud / Linode API v4<br/>Instances · Domains · Volumes"]
+    API["Linode REST API v4<br/>Instances · Domains · Volumes"]
     MOCK["Bundled mock API<br/>in-memory, zero setup"]
   end
 ```
@@ -85,39 +96,33 @@ flowchart TB
 
 ---
 
-## 🎬 Demo
+## 📸 Demo
 
-Real output from `make demo` (the CLI against the bundled mock API):
+Real terminal sessions, captured on **Windows 11 / PowerShell + VS Code**, running the binaries built from this repo against the bundled mock API.
 
-```console
-$ cloudpilot instance create --region us-east --type g6-nanode-1 \
-      --image linode/ubuntu22.04 --label demo-web --tag demo --wait
-Waiting for instance 100001 to be running...
-ID:           100001
-Label:        demo-web
-Status:       running
-Region:       us-east
-Type:         g6-nanode-1
-IPv4:         172.105.150.2
-...
+<div align="center">
 
-$ cloudpilot instance list
-ID      LABEL     STATUS   REGION   TYPE           IPV4            TAGS
-100001  demo-web  running  us-east  g6-nanode-1    172.105.150.2   demo
-100002  demo-db   running  eu-west  g6-standard-1  172.105.150.3   demo
+| ⚙️ Build: 3 binaries from one repo | ✅ Test suite: every package passes |
+|:---:|:---:|
+| <img src="Demo%20Pics/Screenshot%20(681).png" width="430"/><br/><sub>`bin/` holds the CLI, the mock Linode API and the Terraform provider, plus the provider's `main.go` (Plugin Framework `providerserver`).</sub> | <img src="Demo%20Pics/Screenshot%20(679).png" width="430"/><br/><sub>`go test -count=1 ./...` — SDK, CLI, config, output, password, mock server, provider, data sources, resources and integration tests all `ok`.</sub> |
 
-$ cloudpilot instance delete 100001
-Permanently delete instance 100001 (demo-web)? [y/N]: y
-Deleted instance 100001
-```
+| 🌐 CLI: domain lifecycle (table + JSON) | 💾 CLI: volume lifecycle + input validation |
+|:---:|:---:|
+| <img src="Demo%20Pics/Screenshot%20(676).png" width="430"/><br/><sub>`domain get` as key/value and as `-o json`, then `domain delete -y` and an empty `domain list`.</sub> | <img src="Demo%20Pics/Screenshot%20(678).png" width="430"/><br/><sub>`volume create` / `list` / `delete`, command help with global flags, and a clean error for a non-numeric ID.</sub> |
 
-Terraform, through the real plugin protocol (`make tf-demo`):
+| 🧰 Go SDK: runnable example | 🔧 Terraform: local provider setup |
+|:---:|:---:|
+| <img src="Demo%20Pics/Screenshot%20(680).png" width="430"/><br/><sub>`go run ./examples/sdk` creates an instance, polls until `running`, lists with pagination, then deletes it.</sub> | <img src="Demo%20Pics/Screenshot%20(682).png" width="430"/><br/><sub>`dev_overrides` points Terraform at the locally built provider, then `terraform apply` starts (no registry needed).</sub> |
 
-```console
-== apply     →  Apply complete! Resources: 2 added, 0 changed, 0 destroyed.
-== plan      →  No changes. Your infrastructure matches the configuration.
-== destroy   →  Destroy complete! Resources: 2 destroyed.
-```
+| 🚀 Terraform: apply succeeds | 🔍 Terraform: outputs & state |
+|:---:|:---:|
+| <img src="Demo%20Pics/Screenshot%20(685).png" width="430"/><br/><sub>`Plan: 2 to add` → domain and instance created → data sources read → outputs, with `root_password` marked sensitive.</sub> | <img src="Demo%20Pics/Screenshot%20(686).png" width="430"/><br/><sub>`terraform output` and `terraform state show cloudpilot_instance.web`: id, IPs, region, tags, type and a sensitive `root_pass`.</sub> |
+
+| ♻️ Terraform: idempotent re-plan | 🧹 Terraform: clean destroy |
+|:---:|:---:|
+| <img src="Demo%20Pics/Screenshot%20(687).png" width="430"/><br/><sub>A second `terraform plan` refreshes state through the provider and reports **No changes**, so Read matches Create.</sub> | <img src="Demo%20Pics/Screenshot%20(690).png" width="430"/><br/><sub>`terraform destroy`: domain and instance destroyed, outputs cleared, `Destroy complete! Resources: 2 destroyed.`</sub> |
+
+</div>
 
 ---
 
@@ -146,18 +151,36 @@ Terraform, through the real plugin protocol (`make tf-demo`):
 ![GitHub Actions](https://skillicons.dev/icons?i=githubactions)
 ![Linux](https://skillicons.dev/icons?i=linux)
 ![Bash](https://skillicons.dev/icons?i=bash)
+![PowerShell](https://skillicons.dev/icons?i=powershell)
 
 </div>
 
 ---
 
-## 🚀 Run It (3 Commands)
+## 🚀 Getting Started
 
-**Requirements:** Go 1.22+. That's it. No cloud account, no token.
+### Prerequisites
+
+| Tool | Version | Needed for |
+|---|---|---|
+| [Go](https://go.dev/dl/) | 1.22+ | Everything |
+| [Git](https://git-scm.com/downloads) | any | Cloning |
+| [Terraform](https://developer.hashicorp.com/terraform/install) or [OpenTofu](https://opentofu.org/docs/intro/install/) | 1.5+ | Terraform provider demo only |
+| `make` | any | Optional shortcuts (plain `go` commands also work) |
+| Docker | any | Optional |
+
+No cloud account and no API token are needed to try the project.
+
+### 1. Clone
 
 ```bash
-git clone https://github.com/om20an00/cloudpilot.git
-cd cloudpilot
+git clone https://github.com/Om20An00/CloudPilot-Open-Source-Cloud-Infrastructure-Automation-Toolkit.git
+cd CloudPilot-Open-Source-Cloud-Infrastructure-Automation-Toolkit
+```
+
+### 2. Run (3 commands)
+
+```bash
 go mod tidy          # 1. download dependencies, create go.sum (one time)
 make build           # 2. build CLI + mock server + Terraform provider into ./bin
 make demo            # 3. live CLI demo against the local mock API
@@ -173,6 +196,8 @@ go build -o bin/mockserver ./cmd/mockserver
 go build -o bin/terraform-provider-cloudpilot ./cmd/terraform-provider-cloudpilot
 go test ./...
 ```
+
+On Windows these produce `bin\*.exe`; use `.\bin\cloudpilot.exe` in the commands below.
 </details>
 
 | Command | What it does |
@@ -182,6 +207,23 @@ go test ./...
 | `make tf-demo` | Terraform apply → re-plan → destroy (needs `terraform` or `tofu`) |
 | `make mock` | Run the mock Linode API on `:8080` |
 | `make lint` | golangci-lint |
+
+### Windows (PowerShell) walkthrough
+
+```powershell
+# Terminal 1: start the mock Linode API
+.\bin\mockserver.exe
+
+# Terminal 2: point the CLI at it
+$env:CLOUDPILOT_TOKEN   = "demo-token"
+$env:CLOUDPILOT_API_URL = "http://127.0.0.1:8080/v4"
+
+.\bin\cloudpilot.exe instance create --region us-east --type g6-nanode-1 --label web-1 --tag prod
+.\bin\cloudpilot.exe instance list
+.\bin\cloudpilot.exe domain create --domain example.com --soa-email admin@example.com
+.\bin\cloudpilot.exe volume create --label data --region us-east --size 20
+.\bin\cloudpilot.exe instance delete 100001 -y
+```
 
 ---
 
@@ -227,7 +269,7 @@ ready, err := client.Instances.WaitForStatus(ctx, instance.ID,
 all, err := client.Instances.ListAll(ctx) // follows pagination automatically
 ```
 
-Runnable example: `go run ./examples/sdk`.
+Runnable example: `go run ./examples/sdk` (set `CLOUDPILOT_TOKEN` and `CLOUDPILOT_API_URL` first).
 
 ---
 
@@ -262,7 +304,38 @@ resource "cloudpilot_instance" "web" {
 | **Drift** | Resources deleted out-of-band are detected and re-planned for creation |
 | **Validation** | Labels, domain names, emails, zone types checked at plan time with attribute-level diagnostics |
 
-Try it locally with `make tf-demo` (uses `dev_overrides`, so no registry or `init` needed). Full example in [`examples/terraform`](examples/terraform).
+**Run it locally** (no registry or `terraform init` needed, thanks to `dev_overrides`):
+
+```bash
+make tf-demo          # Linux / macOS / Git Bash / WSL
+```
+
+<details>
+<summary><b>Windows PowerShell: manual steps (as in the demo screenshots)</b></summary>
+
+```powershell
+# 1. build, then start the mock API in another terminal: .\bin\mockserver.exe
+$binPath = (Resolve-Path .\bin).Path -replace '\\','/'
+@"
+provider_installation {
+  dev_overrides {
+    "registry.terraform.io/om20an00/cloudpilot" = "$binPath"
+  }
+  direct {}
+}
+"@ | Set-Content .\terraform-dev.tfrc
+
+$env:TF_CLI_CONFIG_FILE = (Resolve-Path .\terraform-dev.tfrc).Path
+$env:TF_VAR_api_url     = "http://127.0.0.1:8080/v4"
+
+cd .\examples\terraform
+terraform apply -auto-approve
+terraform plan            # expect: No changes
+terraform destroy -auto-approve
+```
+</details>
+
+Full example in [`examples/terraform`](examples/terraform).
 
 ---
 
@@ -274,7 +347,11 @@ Try it locally with `make tf-demo` (uses `dev_overrides`, so no registry or `ini
 | **CLI** | Real Cobra tree driven in-process against the mock: lifecycle, JSON/table output, confirmations, config precedence |
 | **Provider** | CRUD + import lifecycle via Plugin Framework request/response types, validators, replacement rules, provider config, data-source filters |
 | **Integration** | End-to-end workflow over real TCP; optional **read-only** live test: `CLOUDPILOT_LIVE_TOKEN=… go test ./tests -run Live -v` |
-| **Terraform e2e** | apply → no-op re-plan → in-place update → drift recreate → import → destroy, via the real plugin protocol (OpenTofu) |
+| **Terraform e2e** | apply → no-op re-plan → in-place update → drift recreate → import → destroy, via the real plugin protocol |
+
+```bash
+make test             # or: go test -race -count=1 ./...
+```
 
 ---
 
@@ -293,12 +370,11 @@ Try it locally with `make tf-demo` (uses `dev_overrides`, so no registry or `ini
 | Mock Linode API | `internal/mockserver`, `cmd/mockserver` |
 | CI / release | `.github/workflows/`, `.goreleaser.yml` |
 
----
-
-## 📁 Repository Layout
+<details>
+<summary><b>📁 Repository layout</b></summary>
 
 ```
-cloudpilot/
+CloudPilot-Open-Source-Cloud-Infrastructure-Automation-Toolkit/
 ├── sdk/                    Go SDK (package linode)
 ├── cli/                    Cobra commands
 ├── terraform-provider/     provider.go · resources/ · datasources/
@@ -308,8 +384,10 @@ cloudpilot/
 ├── tests/                  integration tests
 ├── scripts/                demo.sh · terraform-demo.sh
 ├── docs/                   ROADMAP.md · RESUME_NOTES.md
+├── Demo Pics/              README screenshots
 └── .github/workflows/      ci.yml · release.yml
 ```
+</details>
 
 ---
 
@@ -324,13 +402,54 @@ cloudpilot/
 
 ---
 
+## 🍴 Fork, Clone & Contribute
+
+Contributions of every size are welcome: bug fixes, docs, new resources, tests.
+
+```bash
+# 1. Fork the repo on GitHub (button above), then clone YOUR fork
+git clone https://github.com/<your-username>/CloudPilot-Open-Source-Cloud-Infrastructure-Automation-Toolkit.git
+cd CloudPilot-Open-Source-Cloud-Infrastructure-Automation-Toolkit
+
+# 2. Track the original repo so you can pull in updates
+git remote add upstream https://github.com/Om20An00/CloudPilot-Open-Source-Cloud-Infrastructure-Automation-Toolkit.git
+git fetch upstream && git merge upstream/main
+
+# 3. Create a branch
+git checkout -b feat/my-change
+
+# 4. Make changes, then verify
+go mod tidy && make test && make lint
+
+# 5. Commit and push
+git commit -am "feat: describe your change"
+git push origin feat/my-change
+```
+
+Then open a **Pull Request** from your branch.
+
+**Before opening a PR**
+
+- [ ] `go test -race ./...` passes and new behaviour has tests
+- [ ] `gofmt -s -w .` and `go vet ./...` are clean
+- [ ] Terraform changes keep `plan` stable (no diff after `apply`)
+- [ ] Docs / examples updated if behaviour changed
+
+See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the "adding a new resource" checklist, and [`docs/ROADMAP.md`](docs/ROADMAP.md) for **good first issues**. Found a bug or have an idea? [Open an issue](https://github.com/Om20An00/CloudPilot-Open-Source-Cloud-Infrastructure-Automation-Toolkit/issues/new/choose).
+
+> 🔐 **Security:** never commit API tokens, `terraform.tfstate` or `terraform-dev.tfrc` (all git-ignored). To report a vulnerability, please open a private security advisory instead of a public issue.
+
+---
+
 ## 🧯 Troubleshooting
 
 - **`missing go.sum entry`** → run `go mod tidy` once.
 - **`no API token found`** → run `cloudpilot configure`, or set `CLOUDPILOT_TOKEN`.
 - **`401` from the CLI against the mock** → set both `CLOUDPILOT_API_URL=http://127.0.0.1:8080/v4` and any non-empty token.
 - **Port 8080 busy** → `./bin/mockserver -addr 127.0.0.1:8081` and update the URL.
-- **`make tf-demo` fails** → install [Terraform](https://developer.hashicorp.com/terraform/install) or OpenTofu. On Windows, run it from Git Bash or WSL.
+- **`make` not found on Windows** → use the plain `go build` commands above, or install `make` via Chocolatey / Git Bash.
+- **`make tf-demo` fails** → install [Terraform](https://developer.hashicorp.com/terraform/install) or OpenTofu. On Windows, use the PowerShell steps above.
+- **"Provider development overrides are in effect" warning** → expected. It confirms Terraform is using your locally built provider.
 
 ---
 
@@ -343,17 +462,19 @@ cloudpilot/
 - [ ] Structured logging hook (`slog`) and OpenTelemetry transport
 - [ ] Mock-server fault injection to demo retries
 
-More in [`docs/ROADMAP.md`](docs/ROADMAP.md). Contributions welcome: [`CONTRIBUTING.md`](CONTRIBUTING.md).
+More in [`docs/ROADMAP.md`](docs/ROADMAP.md).
 
 ---
 
 ## 👤 Author
 
-**Om**: [@om20an00](https://github.com/om20an00)
+**Om** · [@Om20An00](https://github.com/Om20An00)
 
 The SDK, CLI, Terraform provider, mock API, tests and CI in this repository were designed and built end to end as an independent, hands-on project.
 
 <div align="center">
+
+**If CloudPilot helped you, please consider giving it a ⭐**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:0E7C86,100:6FE3D0&height=100&section=footer" />
 
