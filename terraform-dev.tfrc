@@ -1,0 +1,6 @@
+provider_installation {
+  dev_overrides {
+    "registry.terraform.io/om20an00/cloudpilot" = "C:/Users/Om Anand Dubey/Downloads/cloudpilot/cloudpilot/bin"
+  }
+  direct {}
+}

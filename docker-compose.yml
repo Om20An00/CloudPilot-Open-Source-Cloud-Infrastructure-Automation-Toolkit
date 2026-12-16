@@ -1,0 +1,8 @@
+# Runs the mock Linode API on http://localhost:8080/v4
+#   docker compose up --build
+services:
+  mockserver:
+    build: .
+    entrypoint: ["/usr/local/bin/mockserver", "-addr", "0.0.0.0:8080"]
+    ports:
+      - "8080:8080"

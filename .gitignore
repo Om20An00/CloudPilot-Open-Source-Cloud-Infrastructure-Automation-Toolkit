@@ -1,0 +1,14 @@
+/bin/
+/dist/
+*.test
+*.out
+coverage.txt
+sandbox.mod
+sandbox.sum
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+.idea/
+.vscode/
+.DS_Store
